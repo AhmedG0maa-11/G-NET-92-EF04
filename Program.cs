@@ -336,7 +336,7 @@ namespace EF_Assignment_04
                 if (!string.IsNullOrWhiteSpace(input))
                     return input;
 
-                Console.WriteLine("Input cannot be empty. Please try again.");
+                Console.WriteLine("Input cannot be empty, Please try again.");
             }
         }
 
